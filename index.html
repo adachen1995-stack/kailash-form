@@ -1,0 +1,296 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>西藏岡仁波齊團員資訊</title>
+<style>
+*{box-sizing:border-box}
+body{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","PingFang TC","Microsoft JhengHei",sans-serif;background:#f5f5f7;margin:0;padding:20px;color:#1d1d1f;-webkit-font-smoothing:antialiased}
+.container{max-width:680px;margin:0 auto}
+.tibet-card{background:#fff;border:0.5px solid rgba(0,0,0,0.1);border-radius:12px;padding:24px;margin-bottom:16px}
+.tibet-header{text-align:center;padding:24px 0 16px}
+.tibet-title{font-size:28px;font-weight:500;margin:0 0 8px;letter-spacing:-0.02em}
+.tibet-sub{font-size:13px;color:#6e6e73;margin:0;line-height:1.5}
+.tibet-info{display:inline-block;background:#f5f5f7;padding:6px 14px;border-radius:999px;font-size:12px;color:#6e6e73;margin-top:10px}
+.field-label{font-size:13px;font-weight:500;color:#1d1d1f;margin:0 0 8px;display:block}
+.field-hint{font-size:12px;color:#86868b;margin:0 0 10px}
+.field-row{margin-bottom:20px}
+.btn-group{display:flex;flex-wrap:wrap;gap:8px}
+.apple-btn{display:inline-block;padding:11px 20px;background:#fff;border:1px solid rgba(0,0,0,0.2);border-radius:999px;font-size:14px;color:#1d1d1f;cursor:pointer;text-align:center;line-height:1.2;user-select:none;-webkit-tap-highlight-color:transparent;transition:all 0.15s}
+.apple-btn:hover{border-color:#1d1d1f}
+.apple-btn:active{transform:scale(0.97)}
+.apple-btn.selected{background:#0071e3;border-color:#0071e3;color:#fff}
+.apple-btn.selected-red{background:#bf4042;border-color:#bf4042;color:#fff}
+.apple-input{width:100%;padding:11px 14px;border:1px solid rgba(0,0,0,0.2);border-radius:8px;font-size:14px;font-family:inherit;background:#fff;color:#1d1d1f;box-sizing:border-box}
+.apple-input:focus{outline:none;border-color:#0071e3;box-shadow:0 0 0 3px rgba(0,113,227,0.15)}
+.row-2{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.section-title{font-size:11px;font-weight:500;color:#86868b;text-transform:uppercase;letter-spacing:0.08em;margin:0 0 14px;padding-bottom:10px;border-bottom:0.5px solid rgba(0,0,0,0.1)}
+.submit-btn{width:100%;padding:14px;background:#0071e3;color:#fff;border:none;border-radius:999px;font-size:15px;font-weight:500;cursor:pointer;font-family:inherit}
+.submit-btn:hover{background:#0077ed}
+.submit-btn:disabled{background:#86868b;cursor:not-allowed}
+.flight-banner{background:#1d1d1f;color:#f5f5f7;padding:18px 22px;border-radius:12px;margin-bottom:20px;display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
+.flight-banner .seg-label{font-size:11px;color:#a1a1a6;text-transform:uppercase;letter-spacing:0.08em;margin:0 0 4px}
+.flight-banner .seg-val{font-size:18px;font-weight:500;margin:0;letter-spacing:-0.01em}
+.flight-banner .seg-arrow{color:#a1a1a6;font-size:18px}
+.deadline{background:#fff8e1;color:#8a6d00;padding:10px 14px;border-radius:8px;font-size:13px;text-align:center;margin-bottom:20px;font-weight:500}
+.req{color:#bf4042;margin-left:2px}
+.hidden{display:none}
+.status-msg{padding:14px 16px;border-radius:8px;font-size:14px;text-align:center;margin-bottom:14px;font-weight:500}
+.status-loading{background:#e3f2fd;color:#0d47a1}
+.status-success{background:#e8f5e9;color:#1b5e20}
+.status-error{background:#ffebee;color:#b71c1c}
+</style>
+</head>
+<body>
+<div class="container">
+
+<div class="tibet-header">
+<h1 class="tibet-title">西藏岡仁波齊團員資訊</h1>
+<p class="tibet-sub">本表僅供團內彙整 · 個資已交付旅行社 · 共 22 人</p>
+<div class="tibet-info">第 3 版 · 截止 5/17</div>
+</div>
+
+<div class="flight-banner">
+<div><p class="seg-label">出發</p><p class="seg-val">07/10 (五) 成都</p></div>
+<div class="seg-arrow">→</div>
+<div><p class="seg-label">航班</p><p class="seg-val">3U6631</p></div>
+<div class="seg-arrow">→</div>
+<div style="text-align:right"><p class="seg-label">抵達</p><p class="seg-val">10:45 拉薩</p></div>
+</div>
+
+<div class="deadline">⏰ 請於 5/17 前完成填寫</div>
+
+<div class="tibet-card">
+<p class="section-title">基本資料</p>
+<div class="field-row">
+<label class="field-label">群組暱稱<span class="req">*</span></label>
+<input type="text" class="apple-input" placeholder="例:Ada、米雪" id="f-name">
+</div>
+<div class="field-row" style="margin-bottom:0">
+<label class="field-label">身分<span class="req">*</span></label>
+<div class="btn-group">
+<span class="apple-btn" data-grp="nation" data-val="台灣">🇹🇼 台灣</span>
+<span class="apple-btn" data-grp="nation" data-val="中國">🇨🇳 中國</span>
+</div>
+</div>
+</div>
+
+<div class="tibet-card">
+<p class="section-title">聯絡方式</p>
+<div class="field-row" style="margin-bottom:0">
+<label class="field-label">本人手機<span class="req">*</span></label>
+<input type="tel" class="apple-input" placeholder="例:886926564117" id="f-phone">
+</div>
+</div>
+
+<div class="tibet-card">
+<p class="section-title">緊急聯絡人</p>
+<p class="field-hint" style="margin-top:-8px;margin-bottom:16px">高海拔行程,如遇狀況需聯繫家屬</p>
+<div class="field-row">
+<label class="field-label">姓名<span class="req">*</span></label>
+<input type="text" class="apple-input" placeholder="例:林秀霞" id="f-emer-name">
+</div>
+<div class="field-row">
+<label class="field-label">關係<span class="req">*</span></label>
+<div class="btn-group">
+<span class="apple-btn" data-grp="rel" data-val="配偶">配偶</span>
+<span class="apple-btn" data-grp="rel" data-val="父母">父母</span>
+<span class="apple-btn" data-grp="rel" data-val="子女">子女</span>
+<span class="apple-btn" data-grp="rel" data-val="手足">手足</span>
+<span class="apple-btn" data-grp="rel" data-val="其他">其他</span>
+</div>
+</div>
+<div class="field-row" style="margin-bottom:0">
+<label class="field-label">電話<span class="req">*</span></label>
+<input type="tel" class="apple-input" placeholder="例:886918026887" id="f-emer-phone">
+</div>
+</div>
+
+<div class="tibet-card">
+<p class="section-title">抵達成都資訊</p>
+<div class="field-row">
+<label class="field-label">交通方式<span class="req">*</span></label>
+<div class="btn-group">
+<span class="apple-btn" data-grp="trans" data-val="航班">✈️ 航班</span>
+<span class="apple-btn" data-grp="trans" data-val="高鐵">🚄 高鐵</span>
+<span class="apple-btn" data-grp="trans" data-val="其他">其他</span>
+</div>
+</div>
+<div class="row-2">
+<div class="field-row">
+<label class="field-label">抵達日期<span class="req">*</span></label>
+<input type="date" class="apple-input" id="f-date">
+</div>
+<div class="field-row">
+<label class="field-label">抵達時間<span class="req">*</span></label>
+<input type="time" class="apple-input" id="f-time">
+</div>
+</div>
+<div class="field-row" style="margin-bottom:0">
+<label class="field-label">航班 / 車次編號<span class="req">*</span></label>
+<input type="text" class="apple-input" placeholder="例:HX0253、CA4108" id="f-flight">
+</div>
+</div>
+
+<div class="tibet-card">
+<p class="section-title">食宿安排</p>
+<div class="field-row">
+<label class="field-label">餐點<span class="req">*</span></label>
+<div class="btn-group">
+<span class="apple-btn" data-grp="meal" data-val="葷">🍖 葷食</span>
+<span class="apple-btn" data-grp="meal" data-val="素">🥗 素食</span>
+</div>
+</div>
+<div class="field-row">
+<label class="field-label">特殊飲食</label>
+<p class="field-hint">過敏、不吃牛/羊、蛋奶素、不吃辣、宗教飲食等</p>
+<input type="text" class="apple-input" placeholder="無特殊需求請填「無」" id="f-diet">
+</div>
+<div class="field-row" style="margin-bottom:0">
+<label class="field-label">房型偏好<span class="req">*</span></label>
+<div class="btn-group" style="margin-bottom:8px">
+<span class="apple-btn" data-grp="room" data-val="雙人房">雙人房</span>
+<span class="apple-btn" data-grp="room" data-val="單人補價">單人補價</span>
+<span class="apple-btn" data-grp="room" data-val="指定室友">指定室友</span>
+</div>
+<input type="text" class="apple-input" placeholder="若指定室友,請填寫對方姓名" id="f-roommate" style="margin-top:4px">
+</div>
+</div>
+
+<div class="tibet-card">
+<p class="section-title">健康註記</p>
+<p class="field-hint" style="margin-top:-8px;margin-bottom:14px">拉薩 3,650 米 · 此欄僅供領隊照應使用</p>
+<div class="field-row" style="margin-bottom:14px">
+<div class="btn-group">
+<span class="apple-btn" data-grp="health" data-val="無">✓ 無特殊狀況</span>
+<span class="apple-btn" data-grp="health" data-val="有">需要註記</span>
+</div>
+</div>
+<input type="text" class="apple-input" placeholder="若有,請說明:高血壓 / 心臟病 / 糖尿病 / 65歲以上 / 其他" id="f-health">
+</div>
+
+<div class="tibet-card hidden" id="taibao-card">
+<p class="section-title">台胞證</p>
+<div class="btn-group">
+<span class="apple-btn" data-grp="taibao" data-val="已繳">✓ 已繳</span>
+<span class="apple-btn" data-grp="taibao" data-val="未繳">尚未繳交</span>
+</div>
+</div>
+
+<div class="tibet-card">
+<p class="section-title">合同簽署 (1-1 / 1-2 / 2)</p>
+<div class="btn-group">
+<span class="apple-btn" data-grp="contract" data-val="全簽">✓ 全部已簽</span>
+<span class="apple-btn" data-grp="contract" data-val="部分">部分已簽</span>
+<span class="apple-btn" data-grp="contract" data-val="未簽">尚未簽署</span>
+</div>
+</div>
+
+<div class="tibet-card">
+<p class="section-title">備註</p>
+<input type="text" class="apple-input" id="f-note">
+</div>
+
+<div id="status-box"></div>
+
+<button class="submit-btn" id="submit-btn">提交</button>
+
+</div>
+
+<script>
+(function(){
+  var WEBHOOK='https://script.google.com/macros/s/AKfycbw6ihJOV0I9u18eCAblEG1ers6MgcAlSNftbSZ6XIt4OklOnZNAD0U8Hu26euKZdPwI/exec';
+  var state={};
+  var taibaoCard=document.getElementById('taibao-card');
+  var submitBtn=document.getElementById('submit-btn');
+  var statusBox=document.getElementById('status-box');
+
+  function selectBtn(btn){
+    var grp=btn.getAttribute('data-grp');
+    var val=btn.getAttribute('data-val');
+    var siblings=document.querySelectorAll('[data-grp="'+grp+'"]');
+    for(var i=0;i<siblings.length;i++){
+      siblings[i].classList.remove('selected');
+      siblings[i].classList.remove('selected-red');
+    }
+    var redCases=(grp==='taibao'&&val==='未繳')||(grp==='contract'&&val==='未簽')||(grp==='health'&&val==='有');
+    btn.classList.add(redCases?'selected-red':'selected');
+    state[grp]=val;
+    if(grp==='nation'){
+      if(val==='台灣'){taibaoCard.classList.remove('hidden')}
+      else{
+        taibaoCard.classList.add('hidden');
+        delete state.taibao;
+        var tb=document.querySelectorAll('[data-grp="taibao"]');
+        for(var j=0;j<tb.length;j++){tb[j].classList.remove('selected');tb[j].classList.remove('selected-red')}
+      }
+    }
+  }
+
+  document.addEventListener('click',function(e){
+    var t=e.target;
+    while(t&&t!==document){
+      if(t.classList&&t.classList.contains('apple-btn')){
+        selectBtn(t);
+        return;
+      }
+      t=t.parentNode;
+    }
+  });
+
+  function showStatus(type,msg){
+    statusBox.innerHTML='<div class="status-msg status-'+type+'">'+msg+'</div>';
+  }
+
+  submitBtn.addEventListener('click',function(){
+    var name=document.getElementById('f-name').value.trim();
+    var phone=document.getElementById('f-phone').value.trim();
+    if(!name){showStatus('error','⚠️ 請填寫群組暱稱');return}
+    if(!state.nation){showStatus('error','⚠️ 請選擇身分(台灣/中國)');return}
+    if(!phone){showStatus('error','⚠️ 請填寫本人手機');return}
+
+    var payload={
+      name:name,
+      nation:state.nation||'',
+      phone:phone,
+      emerName:document.getElementById('f-emer-name').value.trim(),
+      rel:state.rel||'',
+      emerPhone:document.getElementById('f-emer-phone').value.trim(),
+      date:document.getElementById('f-date').value,
+      time:document.getElementById('f-time').value,
+      trans:state.trans||'',
+      flight:document.getElementById('f-flight').value.trim(),
+      meal:state.meal||'',
+      diet:document.getElementById('f-diet').value.trim(),
+      room:state.room||'',
+      roommate:document.getElementById('f-roommate').value.trim(),
+      health:state.health==='有'?(document.getElementById('f-health').value.trim()||'有狀況未說明'):'無特殊狀況',
+      taibao:state.taibao||'',
+      contract:state.contract||'',
+      note:document.getElementById('f-note').value.trim()
+    };
+
+    submitBtn.disabled=true;
+    submitBtn.textContent='傳送中...';
+    showStatus('loading','📡 正在寫入 Google Sheets...');
+
+    fetch(WEBHOOK,{
+      method:'POST',
+      mode:'no-cors',
+      headers:{'Content-Type':'text/plain;charset=utf-8'},
+      body:JSON.stringify(payload)
+    }).then(function(){
+      showStatus('success','✅ 已成功提交!感謝配合 🙏');
+      submitBtn.textContent='已提交 ✓';
+      submitBtn.style.background='#34c759';
+    }).catch(function(err){
+      showStatus('error','❌ 提交失敗:'+err.message);
+      submitBtn.disabled=false;
+      submitBtn.textContent='重試';
+    });
+  });
+})();
+</script>
+</body>
+</html>
